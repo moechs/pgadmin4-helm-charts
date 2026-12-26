@@ -2,6 +2,27 @@ apiVersion: v1
 entries:
   pgadmin4:
   - apiVersion: v2
+    appVersion: 9.20.0
+    created: "2026-12-26T19:33:54.967423366Z"
+    description: pgAdmin4 is a web based administration tool for PostgreSQL database
+    digest: 2c6d9bf6f5aef8c8cb6ac0ad66fdc230e9648e84d455e5d93610a024ab1fee2c
+    home: https://www.pgadmin.org/
+    icon: https://wiki.postgresql.org/images/3/30/PostgreSQL_logo.3colors.120x120.png
+    keywords:
+    - pgadmin
+    - postgres
+    - database
+    - sql
+    maintainers:
+    - email: rowanruseler@gmail.com
+      name: rowanruseler
+    name: pgadmin4
+    sources:
+    - https://github.com/rowanruseler/helm-charts
+    urls:
+    - https://github.com/moechs/pgadmin4-helm-charts/releases/download/pgadmin4-1.63.0/pgadmin4-1.63.0.tgz
+    version: 1.63.0
+  - apiVersion: v2
     appVersion: 9.15.0
     created: "2026-05-12T02:33:22.059845271Z"
     description: pgAdmin4 is a web based administration tool for PostgreSQL database
@@ -85,4 +106,4 @@ entries:
     urls:
     - https://github.com/moechs/pgadmin4-helm-charts/releases/download/pgadmin4-1.59.0/pgadmin4-1.59.0.tgz
     version: 1.59.0
-generated: "2026-05-12T02:33:22.059866272Z"
+generated: "2026-12-26T19:33:54.967441432Z"
